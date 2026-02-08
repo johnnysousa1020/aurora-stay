@@ -1,16 +1,50 @@
-# React + Vite
+# 🏩 Aurora Stay
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aurora Stay é um projeto de site institucional para uma rede fictícia
+de hotéis premium localizados em **São Paulo, Guarujá e Ubatuba**.
+O foco do projeto é apresentar uma experiência moderna, elegante e 
+responsiva, semelhante a sites reais de hotéis atuais.
 
-Currently, two official plugins are available:
+⭐ **Projeto online:**
+https://johnnysousa1020.github.io/aurora-stay/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## ✨ Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Página inicial com destaque da experiência Aurora Stay
+- Seção de hotéis com imagens realistas
+- Layout moderno e profissional
+- Totalmente responsivo (desktop, tablet e mobile)
+- Navegação com React Router
+- Publicação via GitHub Pages
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tecnologias utilizadas
+
+- **React**
+- **Vite**
+- **JavaScript (ES6+)**
+- **CSS puro**
+- **React Router DOM**
+- **Git & GitHub**
+- **GitHub Pages**
+
+---
+
+## 📱 Responsividade
+
+O projeto foi desenvolvido com foco em responsividade, 
+garantindo uma boa experiência em:
+
+- 💻 Notebook / Desktop
+- 📱 Celular
+- 📱 Tablet
+
+---
+
+## Autor
+
+**Johnny Sousa**
+Desenvolvedor Front End Júnior
