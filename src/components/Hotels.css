@@ -1,0 +1,91 @@
+.hotelsis{
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 20px;
+    padding-top: 30px;
+}
+
+.hotelsis h2{
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.hotelsis p{
+    text-align: center;
+    color: #666;
+    margin-bottom: 50px;
+    font-size: 1.1rem;
+}
+
+.hotelsis-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.hotelis-card{
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.8);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hotelis-card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+}
+
+.hotelis-card img{
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.hotelis-card h3{
+    font-size: 1.4rem;
+    margin: 20px 20px 8px;
+}
+
+.hotelis-card p{
+    font-size: 0.95rem;
+    color: #666;
+    margin: 0 20px 25px;
+    line-height: 1.5;
+}
+
+@media (min-width: 768px) and (max-width: 1024px){
+    .hotelsis-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px){
+    .hotelsis{
+        margin: 50px auto;
+        padding-top: 60px;
+    }
+
+    .hotelsis h2{
+        font-size: 1.8rem;
+    }
+
+    .hotelsis p{
+        font-size: 1rem;
+        margin-bottom: 35px;
+    }
+
+    .hotelsis-grid{
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .hotelis-card img{
+        height: 200px;
+    }
+
+    .hotelis-card h3{
+        font-size: 1.3rem;
+    }
+}
